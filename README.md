@@ -50,5 +50,4 @@ QueryPilot-AI/
 ├── mysql_db.py
 ├── requirements.txt
 ├── README.md
-│
-└── screenshots
+└── QueryPilot.pdf
